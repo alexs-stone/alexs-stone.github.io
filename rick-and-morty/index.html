@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121c24">
+<link rel="icon" href="data:,">
+<title>Rick &amp; Morty · 跨维度观察手册</title>
+<style>
+:root {
+  color-scheme: dark;
+  --ink: #f4f2e6;
+  --muted: #b6c4be;
+  --faint: #849893;
+  --line: #3e504d;
+  --lime: #d2e791;
+  --lime-ink: #1a2417;
+  --gold: #dfb779;
+  --gold-ink: #2a2011;
+  --ui: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
+  --serif: "Songti SC", "STSong", "Source Han Serif SC", "Noto Serif CJK SC", serif;
+  --roman: "Iowan Old Style", Baskerville, Georgia, serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100svh;
+  color: var(--ink);
+  background: radial-gradient(ellipse at 50% 0%, #24383b 0%, #142127 45%, #0e161b 100%);
+  font: 14px/1.6 var(--ui);
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
+}
+.wrap {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 clamp(18px, 3.6vw, 48px);
+}
+.mast {
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+}
+.mast-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+.back:hover { color: var(--ink); }
+.series-badge {
+  font: 11px/1.2 "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.14em;
+  color: var(--lime);
+  border: 1px solid rgba(210, 231, 145, 0.35);
+  background: rgba(210, 231, 145, 0.08);
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+main {
+  flex: 1;
+  padding: clamp(32px, 5vh, 58px) 0 64px;
+}
+.hero {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto clamp(30px, 4.5vh, 48px);
+}
+.hero-kicker {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+h1 {
+  font-family: var(--serif);
+  font-size: clamp(34px, 4.8vw, 54px);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+}
+.hero-en {
+  font-family: var(--roman);
+  font-style: italic;
+  font-size: clamp(19px, 2.2vw, 25px);
+  color: var(--muted);
+  margin: 6px 0 14px;
+}
+.hero p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(19, 31, 36, 0.84);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 20px 54px rgba(0, 0, 0, 0.34);
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 28px 66px rgba(0, 0, 0, 0.45);
+}
+.card.m1:hover { border-color: rgba(210, 231, 145, 0.6); }
+.card.m2:hover { border-color: rgba(223, 183, 121, 0.65); }
+.thumb-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: #0f191f;
+}
+.thumb-link img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.card:hover .thumb-link img { transform: scale(1.03); }
+.pill {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  background: rgba(12, 21, 26, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+}
+.m1 .pill { color: var(--lime); border-color: rgba(210, 231, 145, 0.45); }
+.m2 .pill { color: var(--gold); border-color: rgba(223, 183, 121, 0.48); }
+.size-pill {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: rgba(12, 21, 26, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.ep {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--faint);
+  margin-bottom: 6px;
+}
+.body h2 {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.en {
+  font-family: var(--roman);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--muted);
+  margin: 2px 0 12px;
+}
+.desc {
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.65;
+  margin-bottom: 18px;
+}
+.specs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 20px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.spec-item {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.spec-k {
+  font-size: 11px;
+  color: var(--faint);
+  display: block;
+}
+.spec-v {
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.cta {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 18px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: filter 0.15s;
+}
+.m1 .cta { background: var(--lime); color: var(--lime-ink); }
+.m2 .cta { background: var(--gold); color: var(--gold-ink); }
+.cta:hover { filter: brightness(1.07); }
+.note {
+  margin-top: 10px;
+  font-size: 11.5px;
+  color: var(--faint);
+  text-align: center;
+}
+.controls-bar {
+  margin-top: 28px;
+  padding: 16px 22px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(16, 26, 31, 0.65);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 28px;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.controls-bar strong { color: var(--ink); font-weight: 600; }
+footer {
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+  color: var(--faint);
+  font-size: 12px;
+}
+.foot-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+@media (max-width: 860px) {
+  .grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap mast-row">
+    <a class="back" href="../">← AI里斯 作品展厅</a>
+    <span class="series-badge">RICK &amp; MORTY · 3D DIORAMAS</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-kicker">跨维度观察手册 · 在线可交互版</div>
+      <h1>两座 3D 微缩宇宙</h1>
+      <div class="hero-en">Pure Three.js vs Blender GLB + Three.js</div>
+      <p>单文件离线 HTML 零外部请求，支持自由旋转、缩放、功率/速度切换与双层世界穿越。同一主题下对比「纯代码程序建模」与「Blender 精模烘焙混搭」两条技术路线。</p>
+    </section>
+
+    <section class="grid">
+      <article class="card m1">
+        <a class="thumb-link" href="./microverse.html">
+          <img src="./thumb-microverse.jpg" alt="瑞克的微宇宙电池 3D 微缩场景">
+          <span class="pill">01 · 纯 Three.js 程序建模</span>
+          <span class="size-pill">0.78 MiB</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S2 E6 · THE RICKS MUST BE CRAZY</div>
+          <h2>微宇宙电池</h2>
+          <div class="en">Microverse Battery</div>
+          <p class="desc">从车载电池外层发电城出发，观察踏台发电广场与传送门站的瑞克和莫蒂；聚焦泽普实验室后点击圆窗玻璃，直接穿越进电池内部的第二层迷你宇宙峡谷与金色能量核心。</p>
+          <div class="specs">
+            <div class="spec-item"><span class="spec-k">外层三角面</span><span class="spec-v">431,058</span></div>
+            <div class="spec-item"><span class="spec-k">场景层级</span><span class="spec-v">双层穿越</span></div>
+            <div class="spec-item"><span class="spec-k">交互特色</span><span class="spec-v">高低负载</span></div>
+          </div>
+          <a class="cta" href="./microverse.html">进入微宇宙电池 →</a>
+          <div class="note">体积仅 802 KiB · 桌面与手机端均可秒开</div>
+        </div>
+      </article>
+
+      <article class="card m2">
+        <a class="thumb-link" href="./wafer-factory.html">
+          <img src="./thumb-wafer.jpg" alt="瑞城威化工厂 3D 微缩场景">
+          <span class="pill">02 · Blender GLB + Three.js</span>
+          <span class="size-pill">23.80 MiB</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S3 E7 · THE RICKLANTIS MIXUP</div>
+          <h2>瑞城威化工厂</h2>
+          <div class="en">Simple Rick’s Wafer Works</div>
+          <p class="desc">将 8.5 万面厂房钟楼（17 张烘焙贴图）与 10.5 万面 10 轨威化压模生产线（28 张烘焙贴图）以 glTF 嵌入网页；近景支持一键「单看 Blender 模型」，点击厂门直穿进入生产车间。</p>
+          <div class="specs">
+            <div class="spec-item"><span class="spec-k">钟楼精模</span><span class="spec-v">84,914 面</span></div>
+            <div class="spec-item"><span class="spec-k">压模产线</span><span class="spec-v">104,566 面</span></div>
+            <div class="spec-item"><span class="spec-k">交互特色</span><span class="spec-v">资产独立透视</span></div>
+          </div>
+          <a class="cta" href="./wafer-factory.html">进入瑞城威化工厂 →</a>
+          <div class="note">内嵌 Blender 精模与烘焙贴图（23.8 MiB），首次加载请稍候几秒</div>
+        </div>
+      </article>
+    </section>
+
+    <div class="controls-bar">
+      <span><strong>桌面操作</strong>：左键拖动旋转 · 滚轮缩放 · 右键平移 · 方向键微调 · <kbd>0</kbd> 回全景</span>
+      <span><strong>触屏操作</strong>：单指环绕 · 双指缩放</span>
+      <span><strong>画质切换</strong>：右上角可切换「自动 / 精细 / 省电」</span>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>制作：AI里斯（alexs-stone）</span>
+    <span>非商业同人致敬与 WebGL 实时渲染演示 · 原作题材来自 Adult Swim《Rick and Morty》</span>
+  </div>
+</footer>
+</body>
+</html>
