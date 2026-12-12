@@ -17,6 +17,8 @@
   --lime-ink: #1a2417;
   --gold: #dfb779;
   --gold-ink: #2a2011;
+  --cyan: #79eaff;
+  --cyan-ink: #07222b;
   --ui: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
   --serif: "Songti SC", "STSong", "Source Han Serif SC", "Noto Serif CJK SC", serif;
   --roman: "Iowan Old Style", Baskerville, Georgia, serif;
@@ -33,7 +35,7 @@ body {
 }
 .wrap {
   width: 100%;
-  max-width: 1180px;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 0 clamp(18px, 3.6vw, 48px);
 }
@@ -102,8 +104,8 @@ h1 {
 }
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
 }
 .card {
   display: flex;
@@ -121,6 +123,7 @@ h1 {
 }
 .card.m1:hover { border-color: rgba(210, 231, 145, 0.6); }
 .card.m2:hover { border-color: rgba(223, 183, 121, 0.65); }
+.card.m3:hover { border-color: rgba(121, 234, 255, 0.65); }
 .thumb-link {
   position: relative;
   display: block;
@@ -150,6 +153,7 @@ h1 {
 }
 .m1 .pill { color: var(--lime); border-color: rgba(210, 231, 145, 0.45); }
 .m2 .pill { color: var(--gold); border-color: rgba(223, 183, 121, 0.48); }
+.m3 .pill { color: var(--cyan); border-color: rgba(121, 234, 255, 0.48); }
 .size-pill {
   position: absolute;
   top: 14px;
@@ -234,6 +238,7 @@ h1 {
 }
 .m1 .cta { background: var(--lime); color: var(--lime-ink); }
 .m2 .cta { background: var(--gold); color: var(--gold-ink); }
+.m3 .cta { background: var(--cyan); color: var(--cyan-ink); }
 .cta:hover { filter: brightness(1.07); }
 .note {
   margin-top: 10px;
@@ -267,7 +272,10 @@ footer {
   justify-content: space-between;
   gap: 10px;
 }
-@media (max-width: 860px) {
+@media (max-width: 1080px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
   .grid { grid-template-columns: 1fr; }
 }
 </style>
@@ -284,9 +292,9 @@ footer {
   <div class="wrap">
     <section class="hero">
       <div class="hero-kicker">跨维度观察手册 · 在线可交互版</div>
-      <h1>两座 3D 微缩宇宙</h1>
-      <div class="hero-en">Pure Three.js vs Blender GLB + Three.js</div>
-      <p>单文件离线 HTML 零外部请求，支持自由旋转、缩放、功率/速度切换与双层世界穿越。同一主题下对比「纯代码程序建模」与「Blender 精模烘焙混搭」两条技术路线。</p>
+      <h1>三座 3D 微缩宇宙</h1>
+      <div class="hero-en">Pure Three.js · Blender GLB + Three.js · Orbital Ring City</div>
+      <p>单文件离线 HTML 零外部请求，支持自由旋转、缩放、多机位切换与沉浸探索。涵盖「纯代码程序建模」与「Blender 精模 GLB + 着色器特效」三条创作管线。</p>
     </section>
 
     <section class="grid">
@@ -329,6 +337,27 @@ footer {
           </div>
           <a class="cta" href="./wafer-factory.html">进入瑞城威化工厂 →</a>
           <div class="note">内嵌 Blender 精模与烘焙贴图（23.8 MiB），首次加载请稍候几秒</div>
+        </div>
+      </article>
+
+      <article class="card m3">
+        <a class="thumb-link" href="./citadel.html">
+          <img src="./thumb-citadel.jpg" alt="瑞城环都 3D 微缩场景">
+          <span class="pill">03 · 议会高塔 GLB + GLSL 传送门</span>
+          <span class="size-pill">6.41 MiB</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · MULTIVERSE · SP. 01</div>
+          <h2>瑞城环都</h2>
+          <div class="en">The Citadel</div>
+          <p class="desc">宇宙深空星云与环形都市：中央镶嵌 Blender 制作的中枢议会高塔，环绕空轨列车与穿梭飞船群，巨型 Green Portal 传送门采用实时 GLSL 涡旋着色器；支持 5 大观景机位、纯净模式与高清截图导出。</p>
+          <div class="specs">
+            <div class="spec-item"><span class="spec-k">Preset 机位</span><span class="spec-v">5 个机位</span></div>
+            <div class="spec-item"><span class="spec-k">传送门</span><span class="spec-v">实时 GLSL</span></div>
+            <div class="spec-item"><span class="spec-k">交互特色</span><span class="spec-v">双击定位 / 截图</span></div>
+          </div>
+          <a class="cta" href="./citadel.html">进入瑞城环都 →</a>
+          <div class="note">内嵌议会高塔 GLB 与空轨舰队（6.41 MiB），桌面与手机端均可畅游</div>
         </div>
       </article>
     </section>
