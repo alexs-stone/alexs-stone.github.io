@@ -118,6 +118,10 @@ h1 {
   grid-template-columns: 1fr 1fr;
   gap: 10px;
 }
+.feature + .feature { margin-top: 26px; }
+.app-preview { display: block; border-radius: 11px; overflow: hidden; background: #f8f8f1; }
+.app-preview img { display: block; width: 100%; height: auto; }
+.feature a:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
 .preview-pair .wide-shot {
   grid-column: 1 / -1;
 }
@@ -210,9 +214,9 @@ footer {
 
 <main>
   <div class="wrap">
-    <div class="kicker">Interactive WebGL · Single-File HTML</div>
+    <div class="kicker">Interactive WebGL · Web Apps</div>
     <h1>3D 微缩世界与交互网页展厅</h1>
-    <p class="lead">收录可直接用浏览器在线旋转、缩放与穿越探索的单文件交互式 3D 场景与前端实验作品。全部零外部依赖、支持桌面与触屏交互。</p>
+    <p class="lead">在浏览器里探索微缩世界，试用解决日常小问题的网页应用。支持桌面与触屏操作。</p>
 
     <article class="feature">
       <div class="preview-pair">
@@ -236,6 +240,22 @@ footer {
           <a class="btn btn-ghost" href="./rick-and-morty/microverse.html">微宇宙电池</a>
           <a class="btn btn-ghost" href="./rick-and-morty/wafer-factory.html">瑞城威化工厂</a>
           <a class="btn btn-ghost" href="./rick-and-morty/citadel.html">瑞城环都</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="feature" id="packcheck">
+      <a class="app-preview" href="./packcheck/" aria-label="试用 PackCheck 上学书包">
+        <img src="./packcheck/cover.png" loading="lazy" width="1080" height="800" alt="PackCheck 的双孩书包，按前一晚和出门前分开核对物品">
+      </a>
+      <div class="feature-body">
+        <div class="series-tag">COLLECTION 02 · WEB APP</div>
+        <h2>PackCheck · 明天带什么</h2>
+        <div class="feature-en" lang="en">Two lunch boxes. One late email.</div>
+        <p>两个孩子的午餐盒都装好了，老师却临时通知只有二年级供餐。打开书包，看看谁要取出饭盒，谁还得带。中英双语清单可直接使用，两条 AI 示例回放百炼的实测结果。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="./packcheck/">试用 PackCheck →</a>
+          <a class="btn btn-ghost" href="./packcheck/demo.mp4">观看 50 秒演示</a>
         </div>
       </div>
     </article>
