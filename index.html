@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#121c22">
 <link rel="icon" href="data:,">
-<title>AI里斯 · 3D 与交互网页作品展厅</title>
+<title>AI里斯 · 作品集</title>
+<meta name="description" content="AI里斯的个人作品集。打开 PacList 整理书包和旅行箱，或走进可以自由探索的微缩世界。">
+<meta property="og:title" content="AI里斯 · 作品集">
+<meta property="og:description" content="这里有我做的工具和创意实验。有的为了解决日常小麻烦，有的纯粹为了好玩。">
 <style>
 :root {
   color-scheme: dark;
@@ -96,6 +99,7 @@ h1 {
   margin-bottom: 14px;
 }
 .lead {
+  text-wrap: pretty;
   color: var(--muted);
   max-width: 44em;
   font-size: 15px;
@@ -122,9 +126,6 @@ h1 {
 .app-preview { display: block; border-radius: 11px; overflow: hidden; background: #f8f8f1; }
 .app-preview img { display: block; width: 100%; height: auto; }
 .feature a:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
-.preview-pair .wide-shot {
-  grid-column: 1 / -1;
-}
 .preview-pair img {
   display: block;
   width: 100%;
@@ -135,8 +136,8 @@ h1 {
 }
 .feature-body { padding: 8px 6px; }
 .series-tag {
-  font-size: 11px;
-  letter-spacing: 0.14em;
+  font-size: 13px;
+  letter-spacing: 0.10em;
   color: var(--gold);
   margin-bottom: 10px;
   text-transform: uppercase;
@@ -207,16 +208,16 @@ footer {
 <body>
 <header>
   <div class="wrap nav">
-    <div class="brand"><span class="brand-dot"></span><span>AI里斯 · SHOWCASE</span></div>
+    <div class="brand"><span class="brand-dot"></span><span>alexs-stone</span></div>
     <a class="gh-link" href="https://github.com/alexs-stone/alexs-stone.github.io" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
   </div>
 </header>
 
 <main>
   <div class="wrap">
-    <div class="kicker">Interactive WebGL · Web Apps</div>
-    <h1>3D 微缩世界与交互网页展厅</h1>
-    <p class="lead">在浏览器里探索微缩世界，试用解决日常小问题的网页应用。支持桌面与触屏操作。</p>
+    <div class="kicker" lang="en">Selected Works</div>
+    <h1>AI里斯 · 作品集</h1>
+    <p class="lead">这里有我做的工具和创意实验。有的为了解决日常小麻烦，有的纯粹为了好玩。</p>
 
     <article class="feature">
       <div class="preview-pair">
@@ -226,20 +227,24 @@ footer {
         <a href="./rick-and-morty/wafer-factory.html" aria-label="进入瑞城威化工厂">
           <img src="./rick-and-morty/thumb-wafer.jpg" alt="瑞城威化工厂 3D 场景预览">
         </a>
-        <a class="wide-shot" href="./rick-and-morty/citadel.html" aria-label="进入瑞城环都">
+        <a href="./rick-and-morty/citadel.html" aria-label="进入瑞城环都">
           <img src="./rick-and-morty/thumb-citadel.jpg" alt="瑞城环都 3D 场景预览">
+        </a>
+        <a href="./rick-and-morty/memory-archive.html" aria-label="进入记忆档案室">
+          <img src="./rick-and-morty/thumb-memory-archive.jpg" alt="记忆档案室的回放椅与五支记忆管">
         </a>
       </div>
       <div class="feature-body">
-        <div class="series-tag">COLLECTION 01 · RICK &amp; MORTY</div>
-        <h2>跨维度微缩三宇宙</h2>
-        <div class="feature-en">Microverse · Wafer Works · The Citadel</div>
-        <p>三座单文件交互式 3D 场景：纯 Three.js 程序建模《微宇宙电池》（0.78 MiB）、Blender GLB 混搭《瑞城威化工厂》（23.80 MiB），以及议会高塔与 GLSL 涡旋传送门环城《瑞城环都》（6.41 MiB）。</p>
+        <div class="series-tag">01 · 互动场景</div>
+        <h2>跨维度微缩宇宙</h2>
+        <div class="feature-en">Microverse · Wafer Works · The Citadel · Memory Archive</div>
+        <p>从实验室的圆窗钻进电池里的小宇宙，去威化工厂看压模生产线，再到瑞城环都上空俯瞰议会高塔和空轨列车。</p>
         <div class="actions">
           <a class="btn btn-primary" href="./rick-and-morty/">进入 Rick &amp; Morty 展厅 →</a>
           <a class="btn btn-ghost" href="./rick-and-morty/microverse.html">微宇宙电池</a>
           <a class="btn btn-ghost" href="./rick-and-morty/wafer-factory.html">瑞城威化工厂</a>
           <a class="btn btn-ghost" href="./rick-and-morty/citadel.html">瑞城环都</a>
+          <a class="btn btn-ghost" href="./rick-and-morty/memory-archive.html">记忆档案室</a>
         </div>
       </div>
     </article>
@@ -249,7 +254,7 @@ footer {
         <img src="./paclist/cover.png" loading="lazy" width="1080" height="800" alt="PacList 的黄色 3D 旅行箱和可以挑选的随身物品">
       </a>
       <div class="feature-body">
-        <div class="series-tag">COLLECTION 02 · INTERACTIVE 3D</div>
+        <div class="series-tag">02 · 实用工具</div>
         <h2>PacList · 出门带什么</h2>
         <div class="feature-en" lang="en">Choose it. Pack it. Check it.</div>
         <p>给两个孩子分开装书包，或按旅行日期和目的地准备衣物。转动 3D 背包，选好要带的东西，装进实物后再逐件打勾。七种场景都能直接试用，AI 推荐限受邀体验。</p>
@@ -265,7 +270,7 @@ footer {
 <footer>
   <div class="wrap foot-row">
     <span>© AI里斯 · alexs-stone.github.io</span>
-    <span>所有同人场景仅供非商业技术学习与可视化演示</span>
+    <span>Rick &amp; Morty 系列为非商业同人作品</span>
   </div>
 </footer>
 </body>
