@@ -19,6 +19,8 @@
   --gold-ink: #2a2011;
   --cyan: #79eaff;
   --cyan-ink: #07222b;
+  --lavender: #d9c4ff;
+  --lavender-ink: #261b35;
   --ui: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
   --serif: "Songti SC", "STSong", "Source Han Serif SC", "Noto Serif CJK SC", serif;
   --roman: "Iowan Old Style", Baskerville, Georgia, serif;
@@ -104,7 +106,7 @@ h1 {
 }
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
 }
 .card {
@@ -124,6 +126,7 @@ h1 {
 .card.m1:hover { border-color: rgba(210, 231, 145, 0.6); }
 .card.m2:hover { border-color: rgba(223, 183, 121, 0.65); }
 .card.m3:hover { border-color: rgba(121, 234, 255, 0.65); }
+.card.m4:hover { border-color: rgba(217, 196, 255, 0.65); }
 .thumb-link {
   position: relative;
   display: block;
@@ -154,6 +157,7 @@ h1 {
 .m1 .pill { color: var(--lime); border-color: rgba(210, 231, 145, 0.45); }
 .m2 .pill { color: var(--gold); border-color: rgba(223, 183, 121, 0.48); }
 .m3 .pill { color: var(--cyan); border-color: rgba(121, 234, 255, 0.48); }
+.m4 .pill { color: var(--lavender); border-color: rgba(217, 196, 255, 0.48); }
 .size-pill {
   position: absolute;
   top: 14px;
@@ -239,6 +243,7 @@ h1 {
 .m1 .cta { background: var(--lime); color: var(--lime-ink); }
 .m2 .cta { background: var(--gold); color: var(--gold-ink); }
 .m3 .cta { background: var(--cyan); color: var(--cyan-ink); }
+.m4 .cta { background: var(--lavender); color: var(--lavender-ink); }
 .cta:hover { filter: brightness(1.07); }
 .note {
   margin-top: 10px;
@@ -272,9 +277,6 @@ footer {
   justify-content: space-between;
   gap: 10px;
 }
-@media (max-width: 1080px) {
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
 @media (max-width: 720px) {
   .grid { grid-template-columns: 1fr; }
 }
@@ -292,9 +294,9 @@ footer {
   <div class="wrap">
     <section class="hero">
       <div class="hero-kicker">跨维度观察手册 · 在线可交互版</div>
-      <h1>三座 3D 微缩宇宙</h1>
-      <div class="hero-en">Pure Three.js · Blender GLB + Three.js · Orbital Ring City</div>
-      <p>单文件离线 HTML 零外部请求，支持自由旋转、缩放、多机位切换与沉浸探索。涵盖「纯代码程序建模」与「Blender 精模 GLB + 着色器特效」三条创作管线。</p>
+      <h1>四个 3D 微缩世界</h1>
+      <div class="hero-en">Microverse Battery · Wafer Works · The Citadel · Memory Archive</div>
+      <p>任选一张封面进入场景，拖动旋转，放大看细节。每件作品都能保存为单个 HTML 文件，离线打开。</p>
     </section>
 
     <section class="grid">
@@ -360,12 +362,33 @@ footer {
           <div class="note">内嵌议会高塔 GLB 与空轨舰队（6.41 MiB），桌面与手机端均可畅游</div>
         </div>
       </article>
+
+      <article class="card m4">
+        <a class="thumb-link" href="./memory-archive.html">
+          <img src="./thumb-memory-archive.jpg" alt="环形档案墙前的回放椅、五支彩色记忆管和读头">
+          <span class="pill">04 · Blender + Three.js</span>
+          <span class="size-pill">3.56 MiB</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S3 E8 · MORTY’S MIND BLOWERS</div>
+          <h2>记忆档案室</h2>
+          <div class="en">Memory Archive</div>
+          <p class="desc">桌上有五支记忆管，都通向同一座夜班车站。选一支，等它插进读头，再点「回放记忆」。你可以从候车台出发，也可以直接去钟塔、窗边、观星台或售票亭。</p>
+          <div class="specs">
+            <div class="spec-item"><span class="spec-k">回放椅</span><span class="spec-v">Blender</span></div>
+            <div class="spec-item"><span class="spec-k">记忆管架</span><span class="spec-v">Forma</span></div>
+            <div class="spec-item"><span class="spec-k">交互特色</span><span class="spec-v">五个视角</span></div>
+          </div>
+          <a class="cta" href="./memory-archive.html">进入记忆档案室 →</a>
+          <div class="note">返回档案室后，记忆管会自动归位</div>
+        </div>
+      </article>
     </section>
 
     <div class="controls-bar">
-      <span><strong>桌面操作</strong>：左键拖动旋转 · 滚轮缩放 · 右键平移 · 方向键微调 · <kbd>0</kbd> 回全景</span>
-      <span><strong>触屏操作</strong>：单指环绕 · 双指缩放</span>
-      <span><strong>画质切换</strong>：右上角可切换「自动 / 精细 / 省电」</span>
+      <span><strong>桌面操作</strong>　左键拖动旋转 · 滚轮缩放</span>
+      <span><strong>触屏操作</strong>　单指环绕 · 双指缩放</span>
+      <span><strong>画质切换</strong>　部分场景支持「自动 / 精细 / 省电」</span>
     </div>
   </div>
 </main>
