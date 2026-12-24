@@ -1,6 +1,6 @@
 'use strict';
 
-const version = 'f500038b6abe17833a5c047db1459c4b99dcc45a220de30a0ffc2611322e735a';
+const version = 'be5a9698cb7aa33d0e1516068129a2a5de93e8cd4ebec8a71162fff5bbc8ab14';
 const cachePrefix = 'paclist-shell-v1-';
 const cacheName = cachePrefix + version;
 const scope = new URL(self.registration.scope);
