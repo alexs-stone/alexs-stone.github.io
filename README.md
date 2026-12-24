@@ -25,7 +25,7 @@
 
 ## PacList · 出门带什么
 
-在七种出行场景中挑选物品，再对照实物逐件核对。可以为两个孩子分别准备书包，也可以按旅行日期、目的地和天气规划衣物。AI 推荐限受邀体验。
+在七种出行场景中挑选物品，再对照实物逐件核对。可以为两个孩子分别准备书包，也可以按旅行日期、目的地和天气规划衣物。AI 推荐向所有人开放，全站每天共用 60 次，用完仍可使用本地推荐。
 
 [整理书包](https://alexs-stone.github.io/paclist/?lang=zh&bag=school) · [打开旅行箱](https://alexs-stone.github.io/paclist/?lang=zh&bag=travel)
 
