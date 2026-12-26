@@ -280,6 +280,17 @@ footer {
 @media (max-width: 720px) {
   .grid { grid-template-columns: 1fr; }
 }
+.edition .pill{color:var(--tone)}
+.edition .cta{background:var(--tone);color:#161924}
+.edition:hover{border-color:var(--tone)}
+.thumb-link img{height:auto}
+.chapters{display:flex;gap:12px;justify-content:center;margin-top:22px}
+.chapters a{color:var(--ink);text-decoration:none;border:1px solid var(--line);padding:7px 15px;border-radius:24px}
+.chapters a:hover{border-color:var(--gold)}
+.chapter{display:flex;align-items:center;gap:14px;scroll-margin-top:14px;font-weight:600;letter-spacing:.1em;color:var(--gold);margin:0 0 16px}
+.chapter::after{content:"";height:1px;flex:1;background:var(--line)}
+#vol1{margin-top:48px}
+@media(max-width:420px){.series-badge{font-size:9px;padding:5px 7px;letter-spacing:.06em}.body{padding:18px}.spec-item{padding:8px 6px}.spec-v{font-size:12px}.pill,.size-pill{padding:4px 8px}}
 </style>
 </head>
 <body>
@@ -294,12 +305,93 @@ footer {
   <div class="wrap">
     <section class="hero">
       <div class="hero-kicker">跨维度观察手册 · 在线可交互版</div>
-      <h1>四个 3D 微缩世界</h1>
-      <div class="hero-en">Microverse Battery · Wafer Works · The Citadel · Memory Archive</div>
-      <p>任选一张封面进入场景，拖动旋转，放大看细节。每件作品都能保存为单个 HTML 文件，离线打开。</p>
+      <h1>八个 3D 微缩世界</h1>
+      <div class="hero-en">Rick &amp; Morty · Miniature Worlds</div>
+      <p>点封面进入场景，拖动旋转，放大看细节。第二辑还可以拉动滑杆，把机械动作停在任意位置。</p>
+      <nav class="chapters" aria-label="分辑导航"><a href="#vol2">第二辑 · 05–08</a><a href="#vol1">第一辑 · 01–04</a></nav>
     </section>
 
-    <section class="grid">
+    <div class="chapter" id="vol2">第二辑　·　会动的机关</div>
+    <section class="grid" aria-labelledby="vol2">
+      <article class="card edition" style="--tone:#ffd39a">
+        <a class="thumb-link" href="./story-train.html">
+          <img src="./thumb-story-train.jpg" width="960" height="600" alt="车头、车窗和拱桥下的小屋">
+          <span class="pill">05 · 故事列车</span>
+          <span class="size-pill">621 KiB</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S4 E6 · 原创演绎</div>
+          <h2>折页夜班</h2>
+          <div class="en" lang="en">The Paper Express</div>
+          <p class="desc">这列夜车停在石拱桥上。切到「翻页轮轴」，拖动滑杆，看看一排偏心轮怎样依次顶起十五张书页。</p>
+          <div class="specs">
+            <div class="spec-item"><span class="spec-k">三角面</span><span class="spec-v">170,844</span></div>
+            <div class="spec-item"><span class="spec-k">模型细节</span><span class="spec-v">15 张书页</span></div>
+            <div class="spec-item"><span class="spec-k">试一试</span><span class="spec-v">翻开书页</span></div>
+          </div>
+          <a class="cta" href="./story-train.html">进入折页夜班 →</a>
+        </div>
+      </article>
+      <article class="card edition" style="--tone:#ffbd85">
+        <a class="thumb-link" href="./salt-convoy.html">
+          <img src="./thumb-salt-convoy.jpg" width="960" height="600" alt="盐丘上的运水车队与风力水泵">
+          <span class="pill">06 · 废土车队</span>
+          <span class="size-pill">604 KiB</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S3 E2 · 原创演绎</div>
+          <h2>盐脊迁徙</h2>
+          <div class="en" lang="en">Salt Ridge Convoy</div>
+          <p class="desc">从领车前脸转到支腿旁，慢慢拖动滑杆。脚垫先落地，剪式支腿再撑起底盘，让轮胎离开盐地。</p>
+          <div class="specs">
+            <div class="spec-item"><span class="spec-k">三角面</span><span class="spec-v">109,710</span></div>
+            <div class="spec-item"><span class="spec-k">模型细节</span><span class="spec-v">3 辆水车</span></div>
+            <div class="spec-item"><span class="spec-k">试一试</span><span class="spec-v">架起领车</span></div>
+          </div>
+          <a class="cta" href="./salt-convoy.html">进入盐脊迁徙 →</a>
+        </div>
+      </article>
+      <article class="card edition" style="--tone:#8afbdd">
+        <a class="thumb-link" href="./prism-arcade.html">
+          <img src="./thumb-prism-arcade.jpg" width="960" height="600" alt="环绕星球投影的五台霓虹街机">
+          <span class="pill">07 · 星际街机厅</span>
+          <span class="size-pill">625 KiB</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S2 E2 · 原创演绎</div>
+          <h2>余辉投币所</h2>
+          <div class="en" lang="en">Afterglow Arcade</div>
+          <p class="desc">五台街机围着一座投影台。打开折光开关，让机柜里的三棱柱依次转过一面。走近看，每块屏幕都有自己的像素图案。</p>
+          <div class="specs">
+            <div class="spec-item"><span class="spec-k">三角面</span><span class="spec-v">81,322</span></div>
+            <div class="spec-item"><span class="spec-k">模型细节</span><span class="spec-v">5 台街机</span></div>
+            <div class="spec-item"><span class="spec-k">试一试</span><span class="spec-v">开启折光</span></div>
+          </div>
+          <a class="cta" href="./prism-arcade.html">进入余辉投币所 →</a>
+        </div>
+      </article>
+      <article class="card edition" style="--tone:#ffadc2">
+        <a class="thumb-link" href="./tidal-park.html">
+          <img src="./thumb-tidal-park.jpg" width="960" height="600" alt="粉色瓣膜、观览轮和曲线轨道">
+          <span class="pill">08 · 人体乐园</span>
+          <span class="size-pill">605 KiB</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S1 E3 · 原创演绎</div>
+          <h2>潮汐瓣园</h2>
+          <div class="en" lang="en">Tidal Gardens</div>
+          <p class="desc">沿着弯曲的步道看胶囊小车穿过高架轨道。张开瓣膜，三个气囊依次鼓起，步道中央也随之亮起。</p>
+          <div class="specs">
+            <div class="spec-item"><span class="spec-k">三角面</span><span class="spec-v">148,174</span></div>
+            <div class="spec-item"><span class="spec-k">模型细节</span><span class="spec-v">3 片瓣膜</span></div>
+            <div class="spec-item"><span class="spec-k">试一试</span><span class="spec-v">张开瓣膜</span></div>
+          </div>
+          <a class="cta" href="./tidal-park.html">进入潮汐瓣园 →</a>
+        </div>
+      </article>
+    </section>
+    <div class="chapter" id="vol1">第一辑　·　穿越微缩宇宙</div>
+    <section class="grid" aria-labelledby="vol1">
       <article class="card m1">
         <a class="thumb-link" href="./microverse.html">
           <img src="./thumb-microverse.jpg" alt="瑞克的微宇宙电池 3D 微缩场景">

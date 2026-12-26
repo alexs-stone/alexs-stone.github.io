@@ -7,6 +7,20 @@
 ## Rick & Morty · 跨维度微缩宇宙
 
 - **展厅导航页**：https://alexs-stone.github.io/rick-and-morty/
+
+### 第二辑 · 会动的机关
+
+这四件原创微缩模型取材于剧中的不同地点。用 Three.js 实时绘制，场景可单文件离线打开。拖动旋转，滚轮或双指缩放，双击聚焦，拖动进度条检查机械动作。按 1、2、3 切换镜头，H 隐藏或恢复界面。
+
+| 作品 | 灵感 | 大小 | 互动 |
+| --- | --- | ---: | --- |
+| [05 折页夜班](https://alexs-stone.github.io/rick-and-morty/story-train.html) | 故事列车 · S4 E6 | 621 KiB | 翻开书页 · 15 张书页 |
+| [06 盐脊迁徙](https://alexs-stone.github.io/rick-and-morty/salt-convoy.html) | 废土车队 · S3 E2 | 604 KiB | 架起领车 · 3 辆水车 |
+| [07 余辉投币所](https://alexs-stone.github.io/rick-and-morty/prism-arcade.html) | 星际街机厅 · S2 E2 | 625 KiB | 开启折光 · 5 台街机 |
+| [08 潮汐瓣园](https://alexs-stone.github.io/rick-and-morty/tidal-park.html) | 人体乐园 · S1 E3 | 605 KiB | 张开瓣膜 · 3 片瓣膜 |
+
+### 第一辑 · 穿越微缩宇宙
+
 - **01 微宇宙电池（Microverse Battery · S2E6）**：https://alexs-stone.github.io/rick-and-morty/microverse.html
 - **02 瑞城威化工厂（Simple Rick's Wafer Works · S3E7）**：https://alexs-stone.github.io/rick-and-morty/wafer-factory.html
 - **03 瑞城环都（The Citadel · Multiverse SP. 01）**：https://alexs-stone.github.io/rick-and-morty/citadel.html
