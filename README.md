@@ -8,6 +8,16 @@
 
 - **展厅导航页**：https://alexs-stone.github.io/rick-and-morty/
 
+### [第三辑 · 异星远行](https://alexs-stone.github.io/rick-and-morty/vol3/)
+
+三座微缩城市共 25 个预设机位。点大图看全景，点小图直达近景。进入城市后可拖动旋转、双指或滚轮缩放，也可以跟随 Blender 制作的载具环城。按 H 隐藏界面，按 Esc 回到全景。
+
+| 作品 | 灵感 | 跟拍载具 | 互动 |
+| --- | --- | --- | --- |
+| [09 潮汐王城](https://alexs-stone.github.io/rick-and-morty/vol3/atlantis.html) | 亚特兰蒂斯 · S03 E07 | 蝠鲼潜艇 | 唤醒潮汐 |
+| [10 蛇星逆时城](https://alexs-stone.github.io/rick-and-morty/vol3/ouroboros.html) | 蛇星 · S04 E05 | 夜班飞车 | 逆转时间 |
+| [11 悬瀑婚谷](https://alexs-stone.github.io/rick-and-morty/vol3/wedding.html) | 异星婚礼 · S02 E10 | 庆典飞艇 | 点亮庆典 |
+
 ### 第二辑 · 会动的机关
 
 这四件原创微缩模型取材于剧中的不同地点。用 Three.js 实时绘制，场景可单文件离线打开。拖动旋转，滚轮或双指缩放，双击聚焦，拖动进度条检查机械动作。按 1、2、3 切换镜头，H 隐藏或恢复界面。

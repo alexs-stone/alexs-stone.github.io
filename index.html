@@ -205,6 +205,8 @@ footer {
 }
 .preview-pair.current{grid-template-columns:repeat(2,minmax(0,1fr))}
 .preview-pair.current a{min-width:0}
+.preview-pair.current a:first-child{grid-column:1 / -1}
+.preview-pair.current a:first-child img{aspect-ratio:2 / 1}
 .preview-pair.current a:hover img{border-color:var(--lime)}
 </style>
 </head>
@@ -224,23 +226,30 @@ footer {
 
     <article class="feature">
       <div class="preview-pair current">
-        <a href="./rick-and-morty/story-train.html" aria-label="进入折页夜班"><img src="./rick-and-morty/thumb-story-train.jpg" alt="车头、车窗和拱桥下的小屋"></a>
-        <a href="./rick-and-morty/salt-convoy.html" aria-label="进入盐脊迁徙"><img src="./rick-and-morty/thumb-salt-convoy.jpg" alt="盐丘上的运水车队与风力水泵"></a>
-        <a href="./rick-and-morty/prism-arcade.html" aria-label="进入余辉投币所"><img src="./rick-and-morty/thumb-prism-arcade.jpg" alt="环绕星球投影的五台霓虹街机"></a>
-        <a href="./rick-and-morty/tidal-park.html" aria-label="进入潮汐瓣园"><img src="./rick-and-morty/thumb-tidal-park.jpg" alt="粉色瓣膜、观览轮和曲线轨道"></a>
+        <a href="./rick-and-morty/vol3/atlantis.html" aria-label="进入潮汐王城"><img src="./rick-and-morty/vol3/atlantis.jpg" alt="珊瑚礁和潜艇港环绕的海底王城"></a>
+        <a href="./rick-and-morty/vol3/ouroboros.html" aria-label="进入蛇星逆时城"><img src="./rick-and-morty/vol3/ouroboros.jpg" alt="双轨高架环绕的金蛇钟塔和夜市"></a>
+        <a href="./rick-and-morty/vol3/wedding.html" aria-label="进入悬瀑婚谷"><img src="./rick-and-morty/vol3/wedding.jpg" alt="夕阳下的巨树村、双叠瀑布和庆典飞艇"></a>
       </div>
       <div class="feature-body">
-        <div class="series-tag">01 · 互动场景　/　第二辑</div>
+        <div class="series-tag">01 · 互动场景　/　第三辑</div>
         <h2>跨维度微缩宇宙</h2>
         <div class="feature-en">Rick &amp; Morty · Miniature Worlds</div>
-        <p>在故事列车上翻开车顶的书页，架起废土车队的领车，点亮星际街机厅，再去逛一座会呼吸的乐园。</p>
+        <p>第三辑「异星远行」带你潜入海底王城，在蛇星夜市逆转时间，乘飞艇去巨树下赴一场婚礼。</p>
         <div class="actions">
-          <a class="btn btn-primary" href="./rick-and-morty/">浏览全部 8 件作品 →</a>
+          <a class="btn btn-primary" href="./rick-and-morty/vol3/">进入异星远行 →</a>
+          <a class="btn btn-ghost" href="./rick-and-morty/">浏览全部 11 件作品</a>
+          <a class="btn btn-ghost" href="./rick-and-morty/vol3/atlantis.html">潮汐王城</a>
+          <a class="btn btn-ghost" href="./rick-and-morty/vol3/ouroboros.html">蛇星逆时城</a>
+          <a class="btn btn-ghost" href="./rick-and-morty/vol3/wedding.html">悬瀑婚谷</a>
+        </div>
+        <details style="margin-top:14px"><summary style="cursor:pointer;color:var(--muted);font-size:13px">第二辑 · 05–08</summary>
+          <div class="actions" style="margin-top:10px">
           <a class="btn btn-ghost" href="./rick-and-morty/story-train.html">折页夜班</a>
           <a class="btn btn-ghost" href="./rick-and-morty/salt-convoy.html">盐脊迁徙</a>
           <a class="btn btn-ghost" href="./rick-and-morty/prism-arcade.html">余辉投币所</a>
           <a class="btn btn-ghost" href="./rick-and-morty/tidal-park.html">潮汐瓣园</a>
-        </div>
+          </div>
+        </details>
         <details style="margin-top:14px"><summary style="cursor:pointer;color:var(--muted);font-size:13px">第一辑 · 01–04</summary>
           <div class="actions" style="margin-top:10px">
           <a class="btn btn-ghost" href="./rick-and-morty/microverse.html">微宇宙电池</a>

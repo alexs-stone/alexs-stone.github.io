@@ -289,7 +289,13 @@ footer {
 .chapters a:hover{border-color:var(--gold)}
 .chapter{display:flex;align-items:center;gap:14px;scroll-margin-top:14px;font-weight:600;letter-spacing:.1em;color:var(--gold);margin:0 0 16px}
 .chapter::after{content:"";height:1px;flex:1;background:var(--line)}
-#vol1{margin-top:48px}
+#vol1,#vol2{margin-top:48px}
+.chapters{flex-wrap:wrap}
+.chapter .direct{letter-spacing:.04em;color:var(--ink);font-size:13px;text-decoration:none;order:1}
+.chapter .direct:hover{text-decoration:underline}
+@media(min-width:880px){.worlds{grid-template-columns:repeat(3,minmax(0,1fr))}.worlds .body{padding:18px}}
+@media(min-width:721px) and (max-width:879px){.worlds{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.worlds .body{padding:14px}.worlds .ep{font-size:10px;letter-spacing:0}.worlds .pill,.worlds .size-pill{padding:4px 7px;font-size:10px}}
+@media(max-width:500px){.chapters{gap:6px}.chapters a{font-size:12px;padding:7px 8px}.chapter{gap:7px;letter-spacing:.03em}.chapter .direct{font-size:12px}}
 @media(max-width:420px){.series-badge{font-size:9px;padding:5px 7px;letter-spacing:.06em}.body{padding:18px}.spec-item{padding:8px 6px}.spec-v{font-size:12px}.pill,.size-pill{padding:4px 8px}}
 </style>
 </head>
@@ -305,10 +311,56 @@ footer {
   <div class="wrap">
     <section class="hero">
       <div class="hero-kicker">跨维度观察手册 · 在线可交互版</div>
-      <h1>八个 3D 微缩世界</h1>
+      <h1>十一个 3D 微缩世界</h1>
       <div class="hero-en">Rick &amp; Morty · Miniature Worlds</div>
-      <p>点封面进入场景，拖动旋转，放大看细节。第二辑还可以拉动滑杆，把机械动作停在任意位置。</p>
-      <nav class="chapters" aria-label="分辑导航"><a href="#vol2">第二辑 · 05–08</a><a href="#vol1">第一辑 · 01–04</a></nav>
+      <p>点封面进入场景，拖动旋转，放大看细节。第三辑可以跟随载具环城，或从近景入口直接进入街区。</p>
+      <nav class="chapters" aria-label="分辑导航"><a href="#vol3">第三辑 · 09–11</a><a href="#vol2">第二辑 · 05–08</a><a href="#vol1">第一辑 · 01–04</a></nav>
+    </section>
+
+    <div class="chapter" id="vol3">第三辑　·　异星远行<a class="direct" href="./vol3/">全景与近景入口 →</a></div>
+    <section class="grid worlds" aria-labelledby="vol3">
+      <article class="card edition" style="--tone:#69f4dd">
+        <a class="thumb-link" href="./vol3/atlantis.html">
+          <img src="./vol3/atlantis.jpg" width="1792" height="1152" alt="珊瑚礁和潜艇港环绕的海底王城">
+          <span class="pill">09 · 亚特兰蒂斯</span>
+          <span class="size-pill">8 处近景</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S03 E07 · 原创演绎</div>
+          <h2>潮汐王城</h2>
+          <div class="en" lang="en">The Pearl Tide</div>
+          <p class="desc">潜过发光的珊瑚礁，穿过长廊，去看王冠上的珍珠仪。</p>
+          <a class="cta" href="./vol3/atlantis.html">进入潮汐王城 →</a>
+        </div>
+      </article>
+      <article class="card edition" style="--tone:#face72">
+        <a class="thumb-link" href="./vol3/ouroboros.html">
+          <img src="./vol3/ouroboros.jpg" width="1792" height="1152" alt="双轨高架环绕的金蛇钟塔和夜市">
+          <span class="pill">10 · 蛇星</span>
+          <span class="size-pill">8 处近景</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S04 E05 · 原创演绎</div>
+          <h2>蛇星逆时城</h2>
+          <div class="en" lang="en">The Backward Hour</div>
+          <p class="desc">从高架车站下到夜市，拨动时间，让整座城沿原路倒行。</p>
+          <a class="cta" href="./vol3/ouroboros.html">进入蛇星逆时城 →</a>
+        </div>
+      </article>
+      <article class="card edition" style="--tone:#ffd9a2">
+        <a class="thumb-link" href="./vol3/wedding.html">
+          <img src="./vol3/wedding.jpg" width="1792" height="1152" alt="夕阳下的巨树村、双叠瀑布和庆典飞艇">
+          <span class="pill">11 · 异星婚礼</span>
+          <span class="size-pill">6 处近景</span>
+        </a>
+        <div class="body">
+          <div class="ep">RICK AND MORTY · S02 E10 · 原创演绎</div>
+          <h2>悬瀑婚谷</h2>
+          <div class="en" lang="en">Vows In The Clouds</div>
+          <p class="desc">沿瀑布飞入山谷，探访风车下的面包房和巨树里的宴席。</p>
+          <a class="cta" href="./vol3/wedding.html">进入悬瀑婚谷 →</a>
+        </div>
+      </article>
     </section>
 
     <div class="chapter" id="vol2">第二辑　·　会动的机关</div>
